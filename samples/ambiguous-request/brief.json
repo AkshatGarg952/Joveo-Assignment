@@ -1,0 +1,233 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, TX",
+  "summary": "The search found 60 postings for Software Engineer in Austin, TX, with 60 posted in the last 30 days. Pay disclosure was 53%; salary conclusions are directional.",
+  "insights": [
+    {
+      "finding": "60 distinct postings matched; 60 are dated within 30 days.",
+      "confidence": "High",
+      "postings_behind": 60,
+      "caveat": null
+    },
+    {
+      "finding": "Salary was disclosed in 32 of 60 postings (53%).",
+      "confidence": "Medium",
+      "postings_behind": 32,
+      "caveat": "API salary fields can omit pay mentioned only in description text."
+    },
+    {
+      "finding": "Frequently stated skills include: software development, AI, SQL, Python, C++.",
+      "confidence": "High",
+      "postings_behind": 60,
+      "caveat": null
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": "No comparable salary band could be calculated from disclosed pay",
+    "skills_to_highlight": [
+      "software development",
+      "AI",
+      "SQL",
+      "Python",
+      "C++"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "Based on 60 observed postings and 10 distinct employers; this is a proxy for competition, not a direct measure of candidate supply.",
+  "run_notes": {
+    "questions_asked": [
+      "What kind of Engineer do you mean (for example, software, civil, or mechanical)?",
+      "Should I search all of Texas, or a particular city/metro area?"
+    ],
+    "answers_given": {
+      "role": "Software Engineer",
+      "location": "Austin, TX"
+    },
+    "postings_analyzed": 60,
+    "search_attempts": 1,
+    "search_plan": {
+      "titles": [
+        "Software Engineer",
+        "Software Developer",
+        "Programmer",
+        "Application Developer",
+        "Backend Engineer",
+        "Frontend Engineer",
+        "Full Stack Developer"
+      ],
+      "location": "Austin, TX",
+      "country_code": "US",
+      "days_back": 30,
+      "target_postings": 30,
+      "rationale": "The user is looking for Software Engineer roles in Austin, TX. I have included common variants of the job title to broaden the search. The default values for days_back and target_postings are used as they were not specified."
+    },
+    "assumptions": [
+      "Adzuna results are a sample, not a census of all open jobs.",
+      "Adzuna numeric salary fields are treated as annual and reported in the country currency; values are not adjusted for cost of living."
+    ],
+    "warnings": []
+  },
+  "analysis": {
+    "relevant_postings": 60,
+    "recent_postings_30d": 60,
+    "top_employers": [
+      {
+        "employer": "Elastic",
+        "count": 8
+      },
+      {
+        "employer": "IBM",
+        "count": 3
+      },
+      {
+        "employer": "Oracle Corporation",
+        "count": 3
+      },
+      {
+        "employer": "Procore",
+        "count": 3
+      },
+      {
+        "employer": "Eurofins GSC IT DC",
+        "count": 2
+      },
+      {
+        "employer": "Smiths Detection",
+        "count": 2
+      },
+      {
+        "employer": "Target",
+        "count": 2
+      },
+      {
+        "employer": "Cisco",
+        "count": 2
+      },
+      {
+        "employer": "Jobot",
+        "count": 2
+      },
+      {
+        "employer": "Housecall Pro",
+        "count": 2
+      }
+    ],
+    "compensation": {
+      "currency": "USD",
+      "period": "mixed",
+      "min": 96039.34,
+      "median": 163796.41,
+      "middle_50_low": 131611.06,
+      "middle_50_high": 202974.11,
+      "max": 2000000.0,
+      "disclosed_count": 32,
+      "disclosed_share": 0.5333333333333333
+    },
+    "skills": [
+      {
+        "skill": "software development",
+        "posting_count": 17,
+        "share": 0.2833333333333333
+      },
+      {
+        "skill": "AI",
+        "posting_count": 7,
+        "share": 0.11666666666666667
+      },
+      {
+        "skill": "SQL",
+        "posting_count": 4,
+        "share": 0.06666666666666667
+      },
+      {
+        "skill": "Python",
+        "posting_count": 4,
+        "share": 0.06666666666666667
+      },
+      {
+        "skill": "C++",
+        "posting_count": 4,
+        "share": 0.06666666666666667
+      },
+      {
+        "skill": "Elasticsearch",
+        "posting_count": 4,
+        "share": 0.06666666666666667
+      },
+      {
+        "skill": "search",
+        "posting_count": 4,
+        "share": 0.06666666666666667
+      },
+      {
+        "skill": "elastic",
+        "posting_count": 4,
+        "share": 0.06666666666666667
+      },
+      {
+        "skill": "data analysis",
+        "posting_count": 3,
+        "share": 0.05
+      },
+      {
+        "skill": "Linux",
+        "posting_count": 3,
+        "share": 0.05
+      },
+      {
+        "skill": "wireless communication",
+        "posting_count": 3,
+        "share": 0.05
+      },
+      {
+        "skill": "java",
+        "posting_count": 3,
+        "share": 0.05
+      },
+      {
+        "skill": "Power BI",
+        "posting_count": 2,
+        "share": 0.03333333333333333
+      },
+      {
+        "skill": "Data Analytics",
+        "posting_count": 2,
+        "share": 0.03333333333333333
+      },
+      {
+        "skill": "dashboards",
+        "posting_count": 2,
+        "share": 0.03333333333333333
+      },
+      {
+        "skill": "cloud-native",
+        "posting_count": 2,
+        "share": 0.03333333333333333
+      },
+      {
+        "skill": "data infrastructure",
+        "posting_count": 2,
+        "share": 0.03333333333333333
+      },
+      {
+        "skill": "4G LTE",
+        "posting_count": 2,
+        "share": 0.03333333333333333
+      },
+      {
+        "skill": "5G NR",
+        "posting_count": 2,
+        "share": 0.03333333333333333
+      },
+      {
+        "skill": "performance tuning",
+        "posting_count": 2,
+        "share": 0.03333333333333333
+      }
+    ],
+    "analysis_notes": [
+      "Skill counts are based on LLM extraction from posting text and deduplicated within each posting."
+    ]
+  }
+}
